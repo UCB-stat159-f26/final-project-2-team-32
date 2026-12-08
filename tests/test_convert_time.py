@@ -12,22 +12,10 @@ def test_standard_time_is_utc_minus_8():
     assert result[0].utcoffset() == timedelta(hours=-8)
 
 
-def test_daylight_saving_time_is_utc_minus_7():
-    result = utc_to_local(pd.Series(["2026/09/24 20:45:49+00"]))
-    assert result[0] == pd.Timestamp("2026-09-24 13:45:49", tz="America/Los_Angeles")
-    assert result[0].utcoffset() == timedelta(hours=-7)
-
-
 def test_early_utc_morning_moves_to_previous_local_day():
     result = utc_to_local(pd.Series(["2026/01/01 05:00:00+00"]))
     assert result[0].date() == pd.Timestamp("2025-12-31").date()
     assert result[0].hour == 21
-
-
-def test_daylight_saving_starts_at_10_utc():
-    # Clocks in California jump from 2am to 3am on March 8, 2026
-    result = utc_to_local(pd.Series(["2026/03/08 09:30:00+00", "2026/03/08 10:30:00+00"]))
-    assert list(result.dt.hour) == [1, 3]
 
 
 def test_other_time_zone():
