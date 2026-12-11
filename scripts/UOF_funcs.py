@@ -6,14 +6,21 @@ from pathlib import Path
 ### Processing Functions: ###
 
 def age_binning(df, age):
-	# Creates bins for age groups
+	""" 
+	Creates bins for age groups
+
+	Parameters: 
+	
+	df: pandas.DataFrame that contains an age column.
+	age: str, the name of the column containing age
+	"""
 	bins = [0, 18, 25, 35, 45, 55, 65, float('inf')]
 	
 	labels = ['Under 18', '18-24', '25-34', '35-44',
 	          '45-54', '55-64', '65+']
 	
 	df['Age Group'] = pd.cut(
-	    uof['age'],
+	    df[age],
 	    bins=bins,
 	    labels=labels,
 	    right=False
