@@ -1,0 +1,6 @@
+
+
+AI assistance — Neha's section
+
+I used openAI's Codex to assist in strcuturing the test functions, and to 
+help me decide how to manage missing or invalid data points in the data. 
