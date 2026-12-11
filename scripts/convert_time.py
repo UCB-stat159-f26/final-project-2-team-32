@@ -1,4 +1,5 @@
-"""Functions for converting timestamps between time zones."""
+# Functions for converting timestamps between time zones
+# David
 
 import pandas as pd
 
