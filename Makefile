@@ -1,19 +1,30 @@
-.PHONY: all clean 03-clean 03-uof-plots
+PYTHON ?= python
+RSCRIPT ?= Rscript
+NB = $(PYTHON) -m nbconvert --to notebook --execute --inplace --ExecutePreprocessor.timeout=600
 
-all: data/processed/03-use_of_force.csv 03-uof-plots
+.PHONY: env all test data 03-uof-plots
 
-clean: 03-clean
+# Create or update the shared Python and R environment.
+env:
+	@if conda env list | awk '{print $$1}' | grep -qx stat159-team32; then \
+		conda env update -n stat159-team32 -f environment.yml; \
+	else conda env create -f environment.yml; fi
+	conda run -n stat159-team32 Rscript -e 'IRkernel::installspec(user = FALSE, sys_prefix = TRUE)'
 
-# 03-Only removing Camila's Generated Files
-03-clean:
-	rm -f data/processed/03-use_of_force.csv
-	rm -f figures/03-UOF_*.png
-	rm -f .build/03-UOF_plotting.ipynb
+# Run from the repository root, inside the activated environment.
+all: test
+	$(NB) --ExecutePreprocessor.kernel_name=ir notebooks/01_ingest_and_clean_temporal.ipynb
+	$(NB) --ExecutePreprocessor.kernel_name=ir notebooks/01_temporal_patterns_plots.ipynb
+	$(NB) --ExecutePreprocessor.kernel_name=python3 notebooks/02_calls_for_service.ipynb
+	$(MAKE) 03-uof-plots
+	$(NB) --ExecutePreprocessor.kernel_name=python3 notebooks/04_neha_analysis.ipynb notebooks/04_neha_report.ipynb about.ipynb
 
-# 03-Processing Use of Force Data
-data/processed/03-use_of_force.csv: scripts/UOF_funcs.py
-	python scripts/03-UOF_processing.py
+test:
+	$(PYTHON) -m pytest tests -q
+	$(RSCRIPT) scripts/01_run_tests.R
 
-# 03-Plotting From Processed Data
-03-uof-plots: data/processed/03-use_of_force.csv scripts/UOF_funcs.py scripts/03-UOF_plotting.ipynb
-	jupyter nbconvert --to notebook --execute --output-dir=.build scripts/03-UOF_plotting.ipynb
+# Rebuild the use-of-force data and figures.
+03-uof-plots:
+	mkdir -p data/processed
+	$(PYTHON) scripts/03-UOF_processing.py
+	$(NB) --ExecutePreprocessor.kernel_name=python3 scripts/03-UOF_plotting.ipynb

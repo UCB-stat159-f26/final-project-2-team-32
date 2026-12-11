@@ -9,3 +9,9 @@ dependencies:
   - ipykernel
   - pytest
   - requests
+  - numpy
+  - r-base
+  - r-irkernel
+  - r-data.table
+  - r-lubridate
+  - r-ggplot2
