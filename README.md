@@ -2,11 +2,13 @@
 
 We use Berkeley Police Department data to explore when calls and incidents occur, how call types vary, and how recorded police activity differs across demographic groups and ZIP codes.
 
+[Main report](main.ipynb)
+
 ## Analyses
 
-1. **Michelle:** [Data preparation](notebooks/01_ingest_and_clean_temporal.ipynb) and [temporal patterns](notebooks/01_temporal_patterns_plots.ipynb) in calls and cases.
-2. **David:** [Call types by time of day, month, and academic period](notebooks/02_calls_for_service.ipynb).
-3. **Camila:** [Use-of-force levels by race, sex, and age](scripts/03-UOF_plotting.ipynb).
+1. **Michelle:** [Data preparation](notebooks/01_michelle_data_preparation.ipynb) and [temporal patterns](notebooks/01_michelle_analysis.ipynb) in calls and cases.
+2. **David:** [Call types by time of day, month, and academic period](notebooks/02_david_analysis.ipynb), with a [section report](notebooks/02_david_report.ipynb).
+3. **Camila:** [Use-of-force levels by race, sex, and age](scripts/03_camila_analysis.ipynb).
 4. **Neha:** [Call volume, priority, and call types by ZIP code](notebooks/04_neha_analysis.ipynb), with a [section report](notebooks/04_neha_report.ipynb).
 
 [Contributions and reflections](about.ipynb) · [AI documentation](ai-documentation.txt)
@@ -31,7 +33,7 @@ Other commands:
 
 ## Files and data
 
-- `notebooks/`: analysis notebooks and the section 4 report.
+- `notebooks/`: analysis notebooks and the section 2 and 4 reports.
 - `scripts/`: helper functions, processing code, and Camila’s plotting notebook.
 - `tests/`: Python and R tests.
 - `data/`: saved calls, raw force and stops data, and processed summaries.

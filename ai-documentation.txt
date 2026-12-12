@@ -2,5 +2,9 @@
 
 AI assistance — Neha's section
 
-I used openAI's Codex to assist in strcuturing the test functions, and to 
-help me decide how to manage missing or invalid data points in the data. 
+I used openAI's Codex to assist in strcuturing the test functions, and to help me decide 
+how to manage missing or invalid data points in the data. I also had Codex find any 
+mislabeled file paths, as many files were renamed and reorganized throughout the work 
+process, and manually checking every file path would be very time consuming. I also used 
+Codex to add number labels to any unlabeled file to avoid having to manually rename many 
+files, to clearly label and organize everything. 

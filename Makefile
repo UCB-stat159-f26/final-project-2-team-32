@@ -13,11 +13,11 @@ env:
 
 # Run from the repository root, inside the activated environment.
 all: test
-	$(NB) --ExecutePreprocessor.kernel_name=ir notebooks/01_ingest_and_clean_temporal.ipynb
-	$(NB) --ExecutePreprocessor.kernel_name=ir notebooks/01_temporal_patterns_plots.ipynb
-	$(NB) --ExecutePreprocessor.kernel_name=python3 notebooks/02_calls_for_service.ipynb
+	$(NB) --ExecutePreprocessor.kernel_name=ir notebooks/01_michelle_data_preparation.ipynb
+	$(NB) --ExecutePreprocessor.kernel_name=ir notebooks/01_michelle_analysis.ipynb
+	$(NB) --ExecutePreprocessor.kernel_name=python3 notebooks/02_david_analysis.ipynb
 	$(MAKE) 03-uof-plots
-	$(NB) --ExecutePreprocessor.kernel_name=python3 notebooks/04_neha_analysis.ipynb notebooks/04_neha_report.ipynb about.ipynb
+	$(NB) --ExecutePreprocessor.kernel_name=python3 notebooks/04_neha_analysis.ipynb notebooks/02_david_report.ipynb notebooks/04_neha_report.ipynb main.ipynb about.ipynb
 
 test:
 	$(PYTHON) -m pytest tests -q
@@ -27,4 +27,4 @@ test:
 03-uof-plots:
 	mkdir -p data/processed
 	$(PYTHON) scripts/03-UOF_processing.py
-	$(NB) --ExecutePreprocessor.kernel_name=python3 scripts/03-UOF_plotting.ipynb
+	$(NB) --ExecutePreprocessor.kernel_name=python3 scripts/03_camila_analysis.ipynb
