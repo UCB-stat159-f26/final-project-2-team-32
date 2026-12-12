@@ -8,3 +8,12 @@ mislabeled file paths, as many files were renamed and reorganized throughout the
 process, and manually checking every file path would be very time consuming. I also used 
 Codex to add number labels to any unlabeled file to avoid having to manually rename many 
 files, to clearly label and organize everything. 
+
+
+
+AI assistance — Camila's section
+
+I used ChatGPT to assist in organizing my analysis  and troubleshooting issues with Git, 
+file paths, function imports, and Makefile execution. I also used it for guidance on 
+implementing normalized visualizations, structuring summary functions and tests, and 
+refining the wording and organization of my report.
