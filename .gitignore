@@ -145,3 +145,7 @@ cython_debug/
 
 # macOS
 .DS_Store
+
+/.quarto/
+/_site/
+**/*.quarto_ipynb
