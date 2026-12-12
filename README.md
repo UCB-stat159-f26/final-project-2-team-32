@@ -4,6 +4,8 @@ We use Berkeley Police Department data to explore when calls and incidents occur
 
 [Main report](main.ipynb)
 
+[![Launch Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/UCB-stat159-f26/final-project-2-team-32/main?urlpath=lab/tree/main.ipynb)
+
 ## Analyses
 
 1. **Michelle:** [Data preparation](notebooks/01_michelle_data_preparation.ipynb) and [temporal patterns](notebooks/01_michelle_analysis.ipynb) in calls and cases.
@@ -41,3 +43,7 @@ Other commands:
 
 Data comes from the [Berkeley Police Transparency Hub](https://bpd-transparency-initiative-berkeleypd.hub.arcgis.com/). Current analyses use Calls for Service, Crime/Cases, and Use of Force. 
 
+
+## Binder
+
+Click the Binder badge to open the project, then run `make all` in its terminal.
