@@ -27,4 +27,4 @@ test:
 03-uof-plots:
 	mkdir -p data/processed
 	$(PYTHON) scripts/03-UOF_processing.py
-	$(NB) --ExecutePreprocessor.kernel_name=python3 scripts/03_camila_analysis.ipynb
+	$(NB) --ExecutePreprocessor.kernel_name=python3 scripts/03-UOF_plotting.ipynb
