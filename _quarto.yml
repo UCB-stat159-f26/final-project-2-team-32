@@ -1,0 +1,57 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - index.qmd
+    - main.ipynb
+    - notebooks/*.ipynb
+    - scripts/03_camila_analysis.ipynb
+    - about.ipynb
+    - README.md
+  resources:
+    - figures/
+    - ai-documentation.txt
+    - LICENSE
+
+website:
+  title: "Berkeley Police Data — Team 32"
+  site-url: https://ucb-stat159-f26.github.io/final-project-2-team-32/
+  repo-url: https://github.com/UCB-stat159-f26/final-project-2-team-32
+  sidebar:
+    style: docked
+    contents:
+      - href: index.qmd
+        text: Home
+      - href: main.ipynb
+        text: Main report
+      - section: Analyses
+        contents:
+          - section: "1. Michelle — Temporal patterns"
+            contents:
+              - href: notebooks/01_michelle_data_preparation.ipynb
+                text: Data preparation
+              - href: notebooks/01_michelle_analysis.ipynb
+                text: Analysis
+          - href: notebooks/02_david_analysis.ipynb
+            text: "2. David — Call types"
+          - href: scripts/03_camila_analysis.ipynb
+            text: "3. Camila — Use of force"
+          - href: notebooks/04_neha_analysis.ipynb
+            text: "4. Neha — ZIP codes"
+      - href: about.ipynb
+        text: Contributions and reflections
+      - href: README.md
+        text: Setup and project files
+  page-footer:
+    left: "STAT 159 · Team 32"
+    right: '[Launch Binder](https://mybinder.org/v2/gh/UCB-stat159-f26/final-project-2-team-32/main?urlpath=lab/tree/main.ipynb)'
+
+format:
+  html:
+    theme: cosmo
+    toc: true
+    code-fold: true
+    code-summary: Show code
+
+execute:
+  enabled: false

@@ -31,7 +31,6 @@ Other commands:
 
 - `make test`: run the Python and R tests.
 - `make 03-uof-plots`: rebuild the use-of-force data and figures.
-- `make data`: download and refresh the saved 2025 calls subset. Rerun the analysis and check the report afterward.
 
 ## Files and data
 
@@ -44,6 +43,10 @@ Other commands:
 Data comes from the [Berkeley Police Transparency Hub](https://bpd-transparency-initiative-berkeleypd.hub.arcgis.com/). Current analyses use Calls for Service, Crime/Cases, and Use of Force. 
 
 
-## Binder
+## Binder and website
 
 Click the Binder badge to open the project, then run `make all` in its terminal.
+
+To preview the website locally, install [Quarto](https://quarto.org/docs/get-started/) and run `quarto preview`.
+
+For publishing, select **GitHub Actions** under **Settings → Pages**. 

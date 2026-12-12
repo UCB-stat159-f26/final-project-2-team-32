@@ -1,0 +1,13 @@
+---
+title: "Berkeley Police Department Data Analysis"
+---
+
+STAT 159 · Team 32 · Michelle, David, Camila, and Neha
+
+We explore when police activity occurs, how call types vary over time, how recorded force levels differ across demographic groups, and how calls vary across ZIP codes.
+
+Start with the [main report](main.ipynb), then explore the four analyses in the sidebar.
+
+[![Launch Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/UCB-stat159-f26/final-project-2-team-32/main?urlpath=lab/tree/main.ipynb)
+
+Binder opens the project in JupyterLab so you can run the Python and R notebooks. See [setup instructions](README.md) to run the project locally.
