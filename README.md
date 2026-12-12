@@ -10,7 +10,7 @@ We use Berkeley Police Department data to explore when calls and incidents occur
 
 1. **Michelle:** [Data preparation](notebooks/01_michelle_data_preparation.ipynb) and [temporal patterns](notebooks/01_michelle_analysis.ipynb) in calls and cases.
 2. **David:** [Call types by time of day, month, and academic period](notebooks/02_david_analysis.ipynb), with a [section report](notebooks/02_david_report.ipynb).
-3. **Camila:** [Use-of-force levels by race, sex, and age](scripts/03-UOF_plotting.ipynb).
+3. **Camila:** [Use-of-force levels by race, sex, and age](scripts/03-UOF_analysis.ipynb).
 4. **Neha:** [Call volume, priority, and call types by ZIP code](notebooks/04_neha_analysis.ipynb), with a [section report](notebooks/04_neha_report.ipynb).
 
 [Contributions and reflections](about.ipynb) · [AI documentation](ai-documentation.txt)

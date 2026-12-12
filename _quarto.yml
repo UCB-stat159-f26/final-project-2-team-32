@@ -5,7 +5,7 @@ project:
     - index.qmd
     - main.ipynb
     - notebooks/*.ipynb
-    - scripts/03-UOF_plotting.ipynb
+    - scripts/03-UOF_analysis.ipynb
     - about.ipynb
     - README.md
   resources:
@@ -34,7 +34,7 @@ website:
                 text: Analysis
           - href: notebooks/02_david_analysis.ipynb
             text: "2. David — Call types"
-          - href: scripts/03-UOF_plotting.ipynb
+          - href: scripts/03-UOF_analysis.ipynb
             text: "3. Camila — Use of force"
           - href: notebooks/04_neha_analysis.ipynb
             text: "4. Neha — ZIP codes"
